@@ -1,0 +1,6 @@
+student_id,student_name,course_name,enrollment_date,fees_paid
+101,Rahul Sharma,Python Basics,2025-08-01,3500
+102,Anita Verma,Data Science,2025-08-02,4500
+103,John D,Web Development,,4000
+104,,AI Fundamentals,2025-08-04,5000
+105,Priya Singh,Python Basics,2025-08-05

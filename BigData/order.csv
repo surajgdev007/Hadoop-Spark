@@ -1,0 +1,5 @@
+order_id,customer_name,amount,order_date
+1,Ankit,500,2025-01-01
+2,Riya,700,2025/01/02
+3,John,800,01-03-2025
+4,Amit,,2025-01-04
